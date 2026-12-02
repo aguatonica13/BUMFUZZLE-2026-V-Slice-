@@ -3,8 +3,11 @@
 Bumfuzzle 2026 is a mod celebrating the anniversary of Vs. Goober! Goober is a character that I made in MS Paint a while back, and I really enjoy his simple design. So I made a fun mod about him! I hope you all enjoy this mod as much as I did making it!
 
 This mod includes...
+
 - Two songs
 - A whole remade UI
+- Cute characters
+- Fun events
 - Death sprites :D
 
 <img width="1273" height="710" alt="6a10c58dc00af" src="https://github.com/user-attachments/assets/32d3c839-6d3e-4a98-a100-ddcba59e44ba" />
